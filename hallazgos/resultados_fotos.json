@@ -1,0 +1,1261 @@
+{
+  "consultas_originales": [
+    {
+      "condicion": "A. Como evaluar.py (taza en foto, siete en texto)",
+      "pies": {
+        "taza": "a cup of coffee sitting on a table"
+      },
+      "filas": [
+        {
+          "consulta": "Perdí una taza de café",
+          "correcto": "taza",
+          "puesto": 1,
+          "sugerencias": [
+            "taza",
+            "reloj"
+          ],
+          "similitud_correcto": 0.745,
+          "mejor_similitud_ajena": 0.496
+        },
+        {
+          "consulta": "Mi morral verde de tela",
+          "correcto": "mochila",
+          "puesto": 1,
+          "sugerencias": [
+            "mochila",
+            "lentes",
+            "bolso"
+          ],
+          "similitud_correcto": 0.896,
+          "mejor_similitud_ajena": 0.537
+        },
+        {
+          "consulta": "Se me perdió mi llavero de metal",
+          "correcto": "llaves",
+          "puesto": 1,
+          "sugerencias": [
+            "llaves",
+            "bolso",
+            "botella",
+            "audífonos",
+            "lentes"
+          ],
+          "similitud_correcto": 0.585,
+          "mejor_similitud_ajena": 0.379
+        },
+        {
+          "consulta": "Unos auriculares negros grandes",
+          "correcto": "audífonos",
+          "puesto": 3,
+          "sugerencias": [
+            "bolso",
+            "lentes",
+            "audífonos",
+            "mochila",
+            "llaves"
+          ],
+          "similitud_correcto": 0.644,
+          "mejor_similitud_ajena": 0.819
+        },
+        {
+          "consulta": "Mi termo azul para el agua",
+          "correcto": "botella",
+          "puesto": 1,
+          "sugerencias": [
+            "botella"
+          ],
+          "similitud_correcto": 0.52,
+          "mejor_similitud_ajena": 0.266
+        },
+        {
+          "consulta": "Una cartera negra con asas",
+          "correcto": "bolso",
+          "puesto": 1,
+          "sugerencias": [
+            "bolso",
+            "lentes",
+            "audífonos",
+            "botella",
+            "llaves"
+          ],
+          "similitud_correcto": 0.649,
+          "mejor_similitud_ajena": 0.547
+        },
+        {
+          "consulta": "Mis gafas de sol redondas",
+          "correcto": "lentes",
+          "puesto": 1,
+          "sugerencias": [
+            "lentes",
+            "mochila",
+            "reloj",
+            "llaves",
+            "bolso"
+          ],
+          "similitud_correcto": 0.548,
+          "mejor_similitud_ajena": 0.474
+        },
+        {
+          "consulta": "Mi reloj de cuero marrón",
+          "correcto": "reloj",
+          "puesto": 1,
+          "sugerencias": [
+            "reloj",
+            "botella",
+            "lentes",
+            "bolso",
+            "mochila"
+          ],
+          "similitud_correcto": 0.564,
+          "mejor_similitud_ajena": 0.387
+        },
+        {
+          "consulta": "Un paraguas amarillo plegable",
+          "correcto": null,
+          "puesto": null,
+          "sugerencias": [],
+          "similitud_correcto": null,
+          "mejor_similitud_ajena": 0.302
+        },
+        {
+          "consulta": "Un libro de álgebra",
+          "correcto": null,
+          "puesto": null,
+          "sugerencias": [],
+          "similitud_correcto": null,
+          "mejor_similitud_ajena": 0.308
+        },
+        {
+          "consulta": "Mi pelota de fútbol",
+          "correcto": null,
+          "puesto": null,
+          "sugerencias": [],
+          "similitud_correcto": null,
+          "mejor_similitud_ajena": 0.228
+        },
+        {
+          "consulta": "Una bufanda roja de lana",
+          "correcto": null,
+          "puesto": null,
+          "sugerencias": [
+            "lentes",
+            "mochila",
+            "bolso",
+            "botella"
+          ],
+          "similitud_correcto": null,
+          "mejor_similitud_ajena": 0.365
+        }
+      ],
+      "resumen": {
+        "primera": 7,
+        "tres_primeras": 8,
+        "no_aparece": 0,
+        "de": 8,
+        "sugerencias_con_pareja": 31,
+        "sin_pareja_vacias": 3,
+        "sin_pareja": 4,
+        "sugerencias_sin_pareja": 4
+      }
+    },
+    {
+      "condicion": "B. Solo foto, fondo blanco",
+      "pies": {
+        "taza": "a cup of coffee sitting on a table",
+        "audífonos": "a pair of headphones on a white table",
+        "bolso": "a black purse with a black handle",
+        "lentes": "two black and white photos of a pair of black and white sunglasses",
+        "reloj": "a large brown clock with a black and white stripe on it"
+      },
+      "filas": [
+        {
+          "consulta": "Perdí una taza de café",
+          "correcto": "taza",
+          "puesto": 1,
+          "sugerencias": [
+            "taza"
+          ],
+          "similitud_correcto": 0.745,
+          "mejor_similitud_ajena": 0.289
+        },
+        {
+          "consulta": "Mi morral verde de tela",
+          "correcto": "mochila",
+          "puesto": 1,
+          "sugerencias": [
+            "mochila",
+            "bolso",
+            "lentes"
+          ],
+          "similitud_correcto": 0.896,
+          "mejor_similitud_ajena": 0.34
+        },
+        {
+          "consulta": "Se me perdió mi llavero de metal",
+          "correcto": "llaves",
+          "puesto": 1,
+          "sugerencias": [
+            "llaves",
+            "botella"
+          ],
+          "similitud_correcto": 0.585,
+          "mejor_similitud_ajena": 0.374
+        },
+        {
+          "consulta": "Unos auriculares negros grandes",
+          "correcto": "audífonos",
+          "puesto": null,
+          "sugerencias": [
+            "lentes",
+            "bolso",
+            "mochila",
+            "llaves"
+          ],
+          "similitud_correcto": 0.256,
+          "mejor_similitud_ajena": 0.421
+        },
+        {
+          "consulta": "Mi termo azul para el agua",
+          "correcto": "botella",
+          "puesto": 1,
+          "sugerencias": [
+            "botella"
+          ],
+          "similitud_correcto": 0.52,
+          "mejor_similitud_ajena": 0.266
+        },
+        {
+          "consulta": "Una cartera negra con asas",
+          "correcto": "bolso",
+          "puesto": 1,
+          "sugerencias": [
+            "bolso",
+            "botella",
+            "llaves",
+            "mochila"
+          ],
+          "similitud_correcto": 0.791,
+          "mejor_similitud_ajena": 0.376
+        },
+        {
+          "consulta": "Mis gafas de sol redondas",
+          "correcto": "lentes",
+          "puesto": 1,
+          "sugerencias": [
+            "lentes",
+            "mochila",
+            "llaves",
+            "botella",
+            "audífonos"
+          ],
+          "similitud_correcto": 0.52,
+          "mejor_similitud_ajena": 0.474
+        },
+        {
+          "consulta": "Mi reloj de cuero marrón",
+          "correcto": "reloj",
+          "puesto": 1,
+          "sugerencias": [
+            "reloj",
+            "botella",
+            "mochila",
+            "llaves"
+          ],
+          "similitud_correcto": 0.539,
+          "mejor_similitud_ajena": 0.387
+        },
+        {
+          "consulta": "Un paraguas amarillo plegable",
+          "correcto": null,
+          "puesto": null,
+          "sugerencias": [],
+          "similitud_correcto": null,
+          "mejor_similitud_ajena": 0.293
+        },
+        {
+          "consulta": "Un libro de álgebra",
+          "correcto": null,
+          "puesto": null,
+          "sugerencias": [],
+          "similitud_correcto": null,
+          "mejor_similitud_ajena": 0.22
+        },
+        {
+          "consulta": "Mi pelota de fútbol",
+          "correcto": null,
+          "puesto": null,
+          "sugerencias": [],
+          "similitud_correcto": null,
+          "mejor_similitud_ajena": 0.227
+        },
+        {
+          "consulta": "Una bufanda roja de lana",
+          "correcto": null,
+          "puesto": null,
+          "sugerencias": [
+            "mochila",
+            "botella"
+          ],
+          "similitud_correcto": null,
+          "mejor_similitud_ajena": 0.364
+        }
+      ],
+      "resumen": {
+        "primera": 7,
+        "tres_primeras": 7,
+        "no_aparece": 1,
+        "de": 8,
+        "sugerencias_con_pareja": 24,
+        "sin_pareja_vacias": 3,
+        "sin_pareja": 4,
+        "sugerencias_sin_pareja": 2
+      }
+    },
+    {
+      "condicion": "C. Solo foto, fondo negro",
+      "pies": {
+        "taza": "a cup of coffee sitting on a table",
+        "audífonos": "a white and black electronic device on a black surface",
+        "bolso": "a black suitcase with a black handle",
+        "lentes": "two blue and white vases sitting on a table",
+        "reloj": "a clock on a black and white background"
+      },
+      "filas": [
+        {
+          "consulta": "Perdí una taza de café",
+          "correcto": "taza",
+          "puesto": 1,
+          "sugerencias": [
+            "taza"
+          ],
+          "similitud_correcto": 0.745,
+          "mejor_similitud_ajena": 0.233
+        },
+        {
+          "consulta": "Mi morral verde de tela",
+          "correcto": "mochila",
+          "puesto": 1,
+          "sugerencias": [
+            "mochila"
+          ],
+          "similitud_correcto": 0.896,
+          "mejor_similitud_ajena": 0.297
+        },
+        {
+          "consulta": "Se me perdió mi llavero de metal",
+          "correcto": "llaves",
+          "puesto": 1,
+          "sugerencias": [
+            "llaves",
+            "botella"
+          ],
+          "similitud_correcto": 0.585,
+          "mejor_similitud_ajena": 0.374
+        },
+        {
+          "consulta": "Unos auriculares negros grandes",
+          "correcto": "audífonos",
+          "puesto": 2,
+          "sugerencias": [
+            "bolso",
+            "audífonos",
+            "mochila",
+            "llaves"
+          ],
+          "similitud_correcto": 0.367,
+          "mejor_similitud_ajena": 0.397
+        },
+        {
+          "consulta": "Mi termo azul para el agua",
+          "correcto": "botella",
+          "puesto": 1,
+          "sugerencias": [
+            "botella",
+            "lentes"
+          ],
+          "similitud_correcto": 0.52,
+          "mejor_similitud_ajena": 0.384
+        },
+        {
+          "consulta": "Una cartera negra con asas",
+          "correcto": "bolso",
+          "puesto": 1,
+          "sugerencias": [
+            "bolso",
+            "audífonos",
+            "botella",
+            "llaves",
+            "mochila"
+          ],
+          "similitud_correcto": 0.657,
+          "mejor_similitud_ajena": 0.404
+        },
+        {
+          "consulta": "Mis gafas de sol redondas",
+          "correcto": "lentes",
+          "puesto": 3,
+          "sugerencias": [
+            "mochila",
+            "llaves",
+            "lentes",
+            "botella",
+            "taza"
+          ],
+          "similitud_correcto": 0.385,
+          "mejor_similitud_ajena": 0.474
+        },
+        {
+          "consulta": "Mi reloj de cuero marrón",
+          "correcto": "reloj",
+          "puesto": 1,
+          "sugerencias": [
+            "reloj",
+            "botella",
+            "mochila",
+            "llaves"
+          ],
+          "similitud_correcto": 0.43,
+          "mejor_similitud_ajena": 0.387
+        },
+        {
+          "consulta": "Un paraguas amarillo plegable",
+          "correcto": null,
+          "puesto": null,
+          "sugerencias": [],
+          "similitud_correcto": null,
+          "mejor_similitud_ajena": 0.293
+        },
+        {
+          "consulta": "Un libro de álgebra",
+          "correcto": null,
+          "puesto": null,
+          "sugerencias": [],
+          "similitud_correcto": null,
+          "mejor_similitud_ajena": 0.234
+        },
+        {
+          "consulta": "Mi pelota de fútbol",
+          "correcto": null,
+          "puesto": null,
+          "sugerencias": [],
+          "similitud_correcto": null,
+          "mejor_similitud_ajena": 0.227
+        },
+        {
+          "consulta": "Una bufanda roja de lana",
+          "correcto": null,
+          "puesto": null,
+          "sugerencias": [
+            "mochila",
+            "botella"
+          ],
+          "similitud_correcto": null,
+          "mejor_similitud_ajena": 0.364
+        }
+      ],
+      "resumen": {
+        "primera": 6,
+        "tres_primeras": 8,
+        "no_aparece": 0,
+        "de": 8,
+        "sugerencias_con_pareja": 24,
+        "sin_pareja_vacias": 3,
+        "sin_pareja": 4,
+        "sugerencias_sin_pareja": 2
+      }
+    },
+    {
+      "condicion": "D. Foto y texto, fondo blanco",
+      "pies": {
+        "taza": "a cup of coffee sitting on a table",
+        "audífonos": "a pair of headphones on a white table",
+        "bolso": "a black purse with a black handle",
+        "lentes": "two black and white photos of a pair of black and white sunglasses",
+        "reloj": "a large brown clock with a black and white stripe on it"
+      },
+      "filas": [
+        {
+          "consulta": "Perdí una taza de café",
+          "correcto": "taza",
+          "puesto": 1,
+          "sugerencias": [
+            "taza",
+            "reloj"
+          ],
+          "similitud_correcto": 0.745,
+          "mejor_similitud_ajena": 0.407
+        },
+        {
+          "consulta": "Mi morral verde de tela",
+          "correcto": "mochila",
+          "puesto": 1,
+          "sugerencias": [
+            "mochila",
+            "lentes",
+            "bolso",
+            "audífonos"
+          ],
+          "similitud_correcto": 0.896,
+          "mejor_similitud_ajena": 0.545
+        },
+        {
+          "consulta": "Se me perdió mi llavero de metal",
+          "correcto": "llaves",
+          "puesto": 1,
+          "sugerencias": [
+            "llaves",
+            "bolso",
+            "botella",
+            "audífonos"
+          ],
+          "similitud_correcto": 0.585,
+          "mejor_similitud_ajena": 0.378
+        },
+        {
+          "consulta": "Unos auriculares negros grandes",
+          "correcto": "audífonos",
+          "puesto": 3,
+          "sugerencias": [
+            "bolso",
+            "lentes",
+            "audífonos",
+            "mochila",
+            "llaves"
+          ],
+          "similitud_correcto": 0.595,
+          "mejor_similitud_ajena": 0.757
+        },
+        {
+          "consulta": "Mi termo azul para el agua",
+          "correcto": "botella",
+          "puesto": 1,
+          "sugerencias": [
+            "botella"
+          ],
+          "similitud_correcto": 0.52,
+          "mejor_similitud_ajena": 0.266
+        },
+        {
+          "consulta": "Una cartera negra con asas",
+          "correcto": "bolso",
+          "puesto": 1,
+          "sugerencias": [
+            "bolso",
+            "lentes",
+            "audífonos",
+            "botella",
+            "llaves"
+          ],
+          "similitud_correcto": 0.782,
+          "mejor_similitud_ajena": 0.545
+        },
+        {
+          "consulta": "Mis gafas de sol redondas",
+          "correcto": "lentes",
+          "puesto": 1,
+          "sugerencias": [
+            "lentes",
+            "mochila",
+            "reloj",
+            "audífonos",
+            "llaves"
+          ],
+          "similitud_correcto": 0.626,
+          "mejor_similitud_ajena": 0.474
+        },
+        {
+          "consulta": "Mi reloj de cuero marrón",
+          "correcto": "reloj",
+          "puesto": 1,
+          "sugerencias": [
+            "reloj",
+            "lentes",
+            "botella",
+            "bolso",
+            "mochila"
+          ],
+          "similitud_correcto": 0.602,
+          "mejor_similitud_ajena": 0.392
+        },
+        {
+          "consulta": "Un paraguas amarillo plegable",
+          "correcto": null,
+          "puesto": null,
+          "sugerencias": [],
+          "similitud_correcto": null,
+          "mejor_similitud_ajena": 0.315
+        },
+        {
+          "consulta": "Un libro de álgebra",
+          "correcto": null,
+          "puesto": null,
+          "sugerencias": [],
+          "similitud_correcto": null,
+          "mejor_similitud_ajena": 0.292
+        },
+        {
+          "consulta": "Mi pelota de fútbol",
+          "correcto": null,
+          "puesto": null,
+          "sugerencias": [],
+          "similitud_correcto": null,
+          "mejor_similitud_ajena": 0.227
+        },
+        {
+          "consulta": "Una bufanda roja de lana",
+          "correcto": null,
+          "puesto": null,
+          "sugerencias": [
+            "mochila",
+            "lentes",
+            "bolso",
+            "botella"
+          ],
+          "similitud_correcto": null,
+          "mejor_similitud_ajena": 0.364
+        }
+      ],
+      "resumen": {
+        "primera": 7,
+        "tres_primeras": 8,
+        "no_aparece": 0,
+        "de": 8,
+        "sugerencias_con_pareja": 31,
+        "sin_pareja_vacias": 3,
+        "sin_pareja": 4,
+        "sugerencias_sin_pareja": 4
+      }
+    },
+    {
+      "condicion": "E. Foto y texto, fondo negro",
+      "pies": {
+        "taza": "a cup of coffee sitting on a table",
+        "audífonos": "a white and black electronic device on a black surface",
+        "bolso": "a black suitcase with a black handle",
+        "lentes": "two blue and white vases sitting on a table",
+        "reloj": "a clock on a black and white background"
+      },
+      "filas": [
+        {
+          "consulta": "Perdí una taza de café",
+          "correcto": "taza",
+          "puesto": 1,
+          "sugerencias": [
+            "taza",
+            "reloj"
+          ],
+          "similitud_correcto": 0.745,
+          "mejor_similitud_ajena": 0.426
+        },
+        {
+          "consulta": "Mi morral verde de tela",
+          "correcto": "mochila",
+          "puesto": 1,
+          "sugerencias": [
+            "mochila",
+            "lentes",
+            "bolso",
+            "audífonos"
+          ],
+          "similitud_correcto": 0.896,
+          "mejor_similitud_ajena": 0.546
+        },
+        {
+          "consulta": "Se me perdió mi llavero de metal",
+          "correcto": "llaves",
+          "puesto": 1,
+          "sugerencias": [
+            "llaves",
+            "audífonos",
+            "bolso",
+            "botella",
+            "lentes"
+          ],
+          "similitud_correcto": 0.585,
+          "mejor_similitud_ajena": 0.397
+        },
+        {
+          "consulta": "Unos auriculares negros grandes",
+          "correcto": "audífonos",
+          "puesto": 2,
+          "sugerencias": [
+            "bolso",
+            "audífonos",
+            "lentes",
+            "mochila",
+            "llaves"
+          ],
+          "similitud_correcto": 0.65,
+          "mejor_similitud_ajena": 0.771
+        },
+        {
+          "consulta": "Mi termo azul para el agua",
+          "correcto": "botella",
+          "puesto": 1,
+          "sugerencias": [
+            "botella"
+          ],
+          "similitud_correcto": 0.52,
+          "mejor_similitud_ajena": 0.302
+        },
+        {
+          "consulta": "Una cartera negra con asas",
+          "correcto": "bolso",
+          "puesto": 1,
+          "sugerencias": [
+            "bolso",
+            "audífonos",
+            "lentes",
+            "botella",
+            "llaves"
+          ],
+          "similitud_correcto": 0.74,
+          "mejor_similitud_ajena": 0.541
+        },
+        {
+          "consulta": "Mis gafas de sol redondas",
+          "correcto": "lentes",
+          "puesto": 1,
+          "sugerencias": [
+            "lentes",
+            "mochila",
+            "reloj",
+            "llaves",
+            "botella"
+          ],
+          "similitud_correcto": 0.612,
+          "mejor_similitud_ajena": 0.474
+        },
+        {
+          "consulta": "Mi reloj de cuero marrón",
+          "correcto": "reloj",
+          "puesto": 1,
+          "sugerencias": [
+            "reloj",
+            "botella",
+            "lentes",
+            "mochila",
+            "llaves"
+          ],
+          "similitud_correcto": 0.558,
+          "mejor_similitud_ajena": 0.387
+        },
+        {
+          "consulta": "Un paraguas amarillo plegable",
+          "correcto": null,
+          "puesto": null,
+          "sugerencias": [
+            "lentes"
+          ],
+          "similitud_correcto": null,
+          "mejor_similitud_ajena": 0.325
+        },
+        {
+          "consulta": "Un libro de álgebra",
+          "correcto": null,
+          "puesto": null,
+          "sugerencias": [],
+          "similitud_correcto": null,
+          "mejor_similitud_ajena": 0.294
+        },
+        {
+          "consulta": "Mi pelota de fútbol",
+          "correcto": null,
+          "puesto": null,
+          "sugerencias": [],
+          "similitud_correcto": null,
+          "mejor_similitud_ajena": 0.227
+        },
+        {
+          "consulta": "Una bufanda roja de lana",
+          "correcto": null,
+          "puesto": null,
+          "sugerencias": [
+            "lentes",
+            "mochila",
+            "botella"
+          ],
+          "similitud_correcto": null,
+          "mejor_similitud_ajena": 0.395
+        }
+      ],
+      "resumen": {
+        "primera": 7,
+        "tres_primeras": 8,
+        "no_aparece": 0,
+        "de": 8,
+        "sugerencias_con_pareja": 32,
+        "sin_pareja_vacias": 2,
+        "sin_pareja": 4,
+        "sugerencias_sin_pareja": 4
+      }
+    },
+    {
+      "condicion": "Referencia por palabras",
+      "pies": {},
+      "filas": [
+        {
+          "consulta": "Perdí una taza de café",
+          "correcto": "taza",
+          "puesto": null,
+          "sugerencias": [
+            "reloj"
+          ]
+        },
+        {
+          "consulta": "Mi morral verde de tela",
+          "correcto": "mochila",
+          "puesto": 1,
+          "sugerencias": [
+            "mochila"
+          ]
+        },
+        {
+          "consulta": "Se me perdió mi llavero de metal",
+          "correcto": "llaves",
+          "puesto": null,
+          "sugerencias": []
+        },
+        {
+          "consulta": "Unos auriculares negros grandes",
+          "correcto": "audífonos",
+          "puesto": 1,
+          "sugerencias": [
+            "audífonos"
+          ]
+        },
+        {
+          "consulta": "Mi termo azul para el agua",
+          "correcto": "botella",
+          "puesto": 1,
+          "sugerencias": [
+            "botella"
+          ]
+        },
+        {
+          "consulta": "Una cartera negra con asas",
+          "correcto": "bolso",
+          "puesto": 1,
+          "sugerencias": [
+            "bolso"
+          ]
+        },
+        {
+          "consulta": "Mis gafas de sol redondas",
+          "correcto": "lentes",
+          "puesto": null,
+          "sugerencias": []
+        },
+        {
+          "consulta": "Mi reloj de cuero marrón",
+          "correcto": "reloj",
+          "puesto": 1,
+          "sugerencias": [
+            "reloj"
+          ]
+        },
+        {
+          "consulta": "Un paraguas amarillo plegable",
+          "correcto": null,
+          "puesto": null,
+          "sugerencias": []
+        },
+        {
+          "consulta": "Un libro de álgebra",
+          "correcto": null,
+          "puesto": null,
+          "sugerencias": []
+        },
+        {
+          "consulta": "Mi pelota de fútbol",
+          "correcto": null,
+          "puesto": null,
+          "sugerencias": []
+        },
+        {
+          "consulta": "Una bufanda roja de lana",
+          "correcto": null,
+          "puesto": null,
+          "sugerencias": []
+        }
+      ],
+      "resumen": {
+        "primera": 5,
+        "tres_primeras": 5,
+        "no_aparece": 3,
+        "de": 8,
+        "sugerencias_con_pareja": 6,
+        "sin_pareja_vacias": 4,
+        "sin_pareja": 4,
+        "sugerencias_sin_pareja": 0
+      }
+    }
+  ],
+  "consultas_plantilla": [
+    {
+      "condicion": "A. Como evaluar.py (taza en foto, siete en texto)",
+      "pies": {
+        "taza": "a cup of coffee sitting on a table"
+      },
+      "filas": [
+        {
+          "consulta": "Perdí una taza de café",
+          "correcto": "taza",
+          "puesto": 1,
+          "sugerencias": [
+            "taza",
+            "reloj"
+          ],
+          "similitud_correcto": 0.745,
+          "mejor_similitud_ajena": 0.496
+        },
+        {
+          "consulta": "Perdí unos audífonos de diadema",
+          "correcto": "audífonos",
+          "puesto": 1,
+          "sugerencias": [
+            "audífonos",
+            "bolso",
+            "llaves"
+          ],
+          "similitud_correcto": 0.528,
+          "mejor_similitud_ajena": 0.361
+        },
+        {
+          "consulta": "Perdí un bolso negro",
+          "correcto": "bolso",
+          "puesto": 1,
+          "sugerencias": [
+            "bolso",
+            "lentes",
+            "audífonos"
+          ],
+          "similitud_correcto": 0.504,
+          "mejor_similitud_ajena": 0.361
+        },
+        {
+          "consulta": "Perdí unas gafas de sol",
+          "correcto": "lentes",
+          "puesto": null,
+          "sugerencias": [],
+          "similitud_correcto": 0.302,
+          "mejor_similitud_ajena": 0.294
+        },
+        {
+          "consulta": "Perdí un reloj de cuero",
+          "correcto": "reloj",
+          "puesto": 1,
+          "sugerencias": [
+            "reloj"
+          ],
+          "similitud_correcto": 0.331,
+          "mejor_similitud_ajena": 0.278
+        }
+      ],
+      "resumen": {
+        "primera": 4,
+        "tres_primeras": 4,
+        "no_aparece": 1,
+        "de": 5,
+        "sugerencias_con_pareja": 9,
+        "sin_pareja_vacias": 0,
+        "sin_pareja": 0,
+        "sugerencias_sin_pareja": 0
+      }
+    },
+    {
+      "condicion": "B. Solo foto, fondo blanco",
+      "pies": {
+        "taza": "a cup of coffee sitting on a table",
+        "audífonos": "a pair of headphones on a white table",
+        "bolso": "a black purse with a black handle",
+        "lentes": "two black and white photos of a pair of black and white sunglasses",
+        "reloj": "a large brown clock with a black and white stripe on it"
+      },
+      "filas": [
+        {
+          "consulta": "Perdí una taza de café",
+          "correcto": "taza",
+          "puesto": 1,
+          "sugerencias": [
+            "taza"
+          ],
+          "similitud_correcto": 0.745,
+          "mejor_similitud_ajena": 0.289
+        },
+        {
+          "consulta": "Perdí unos audífonos de diadema",
+          "correcto": "audífonos",
+          "puesto": 1,
+          "sugerencias": [
+            "audífonos",
+            "llaves"
+          ],
+          "similitud_correcto": 0.419,
+          "mejor_similitud_ajena": 0.334
+        },
+        {
+          "consulta": "Perdí un bolso negro",
+          "correcto": "bolso",
+          "puesto": 1,
+          "sugerencias": [
+            "bolso"
+          ],
+          "similitud_correcto": 0.678,
+          "mejor_similitud_ajena": 0.227
+        },
+        {
+          "consulta": "Perdí unas gafas de sol",
+          "correcto": "lentes",
+          "puesto": 1,
+          "sugerencias": [
+            "lentes"
+          ],
+          "similitud_correcto": 0.563,
+          "mejor_similitud_ajena": 0.274
+        },
+        {
+          "consulta": "Perdí un reloj de cuero",
+          "correcto": "reloj",
+          "puesto": null,
+          "sugerencias": [],
+          "similitud_correcto": 0.298,
+          "mejor_similitud_ajena": 0.274
+        }
+      ],
+      "resumen": {
+        "primera": 4,
+        "tres_primeras": 4,
+        "no_aparece": 1,
+        "de": 5,
+        "sugerencias_con_pareja": 5,
+        "sin_pareja_vacias": 0,
+        "sin_pareja": 0,
+        "sugerencias_sin_pareja": 0
+      }
+    },
+    {
+      "condicion": "C. Solo foto, fondo negro",
+      "pies": {
+        "taza": "a cup of coffee sitting on a table",
+        "audífonos": "a white and black electronic device on a black surface",
+        "bolso": "a black suitcase with a black handle",
+        "lentes": "two blue and white vases sitting on a table",
+        "reloj": "a clock on a black and white background"
+      },
+      "filas": [
+        {
+          "consulta": "Perdí una taza de café",
+          "correcto": "taza",
+          "puesto": 1,
+          "sugerencias": [
+            "taza"
+          ],
+          "similitud_correcto": 0.745,
+          "mejor_similitud_ajena": 0.233
+        },
+        {
+          "consulta": "Perdí unos audífonos de diadema",
+          "correcto": "audífonos",
+          "puesto": null,
+          "sugerencias": [
+            "llaves"
+          ],
+          "similitud_correcto": 0.273,
+          "mejor_similitud_ajena": 0.334
+        },
+        {
+          "consulta": "Perdí un bolso negro",
+          "correcto": "bolso",
+          "puesto": 1,
+          "sugerencias": [
+            "bolso"
+          ],
+          "similitud_correcto": 0.624,
+          "mejor_similitud_ajena": 0.282
+        },
+        {
+          "consulta": "Perdí unas gafas de sol",
+          "correcto": "lentes",
+          "puesto": null,
+          "sugerencias": [],
+          "similitud_correcto": 0.221,
+          "mejor_similitud_ajena": 0.274
+        },
+        {
+          "consulta": "Perdí un reloj de cuero",
+          "correcto": "reloj",
+          "puesto": null,
+          "sugerencias": [],
+          "similitud_correcto": 0.288,
+          "mejor_similitud_ajena": 0.265
+        }
+      ],
+      "resumen": {
+        "primera": 2,
+        "tres_primeras": 2,
+        "no_aparece": 3,
+        "de": 5,
+        "sugerencias_con_pareja": 3,
+        "sin_pareja_vacias": 0,
+        "sin_pareja": 0,
+        "sugerencias_sin_pareja": 0
+      }
+    },
+    {
+      "condicion": "D. Foto y texto, fondo blanco",
+      "pies": {
+        "taza": "a cup of coffee sitting on a table",
+        "audífonos": "a pair of headphones on a white table",
+        "bolso": "a black purse with a black handle",
+        "lentes": "two black and white photos of a pair of black and white sunglasses",
+        "reloj": "a large brown clock with a black and white stripe on it"
+      },
+      "filas": [
+        {
+          "consulta": "Perdí una taza de café",
+          "correcto": "taza",
+          "puesto": 1,
+          "sugerencias": [
+            "taza",
+            "reloj"
+          ],
+          "similitud_correcto": 0.745,
+          "mejor_similitud_ajena": 0.407
+        },
+        {
+          "consulta": "Perdí unos audífonos de diadema",
+          "correcto": "audífonos",
+          "puesto": 1,
+          "sugerencias": [
+            "audífonos",
+            "bolso",
+            "llaves",
+            "lentes"
+          ],
+          "similitud_correcto": 0.568,
+          "mejor_similitud_ajena": 0.355
+        },
+        {
+          "consulta": "Perdí un bolso negro",
+          "correcto": "bolso",
+          "puesto": 1,
+          "sugerencias": [
+            "bolso",
+            "lentes"
+          ],
+          "similitud_correcto": 0.631,
+          "mejor_similitud_ajena": 0.367
+        },
+        {
+          "consulta": "Perdí unas gafas de sol",
+          "correcto": "lentes",
+          "puesto": 1,
+          "sugerencias": [
+            "lentes"
+          ],
+          "similitud_correcto": 0.452,
+          "mejor_similitud_ajena": 0.285
+        },
+        {
+          "consulta": "Perdí un reloj de cuero",
+          "correcto": "reloj",
+          "puesto": 1,
+          "sugerencias": [
+            "reloj"
+          ],
+          "similitud_correcto": 0.347,
+          "mejor_similitud_ajena": 0.311
+        }
+      ],
+      "resumen": {
+        "primera": 5,
+        "tres_primeras": 5,
+        "no_aparece": 0,
+        "de": 5,
+        "sugerencias_con_pareja": 10,
+        "sin_pareja_vacias": 0,
+        "sin_pareja": 0,
+        "sugerencias_sin_pareja": 0
+      }
+    },
+    {
+      "condicion": "E. Foto y texto, fondo negro",
+      "pies": {
+        "taza": "a cup of coffee sitting on a table",
+        "audífonos": "a white and black electronic device on a black surface",
+        "bolso": "a black suitcase with a black handle",
+        "lentes": "two blue and white vases sitting on a table",
+        "reloj": "a clock on a black and white background"
+      },
+      "filas": [
+        {
+          "consulta": "Perdí una taza de café",
+          "correcto": "taza",
+          "puesto": 1,
+          "sugerencias": [
+            "taza",
+            "reloj"
+          ],
+          "similitud_correcto": 0.745,
+          "mejor_similitud_ajena": 0.426
+        },
+        {
+          "consulta": "Perdí unos audífonos de diadema",
+          "correcto": "audífonos",
+          "puesto": 1,
+          "sugerencias": [
+            "audífonos",
+            "bolso",
+            "llaves",
+            "lentes"
+          ],
+          "similitud_correcto": 0.522,
+          "mejor_similitud_ajena": 0.359
+        },
+        {
+          "consulta": "Perdí un bolso negro",
+          "correcto": "bolso",
+          "puesto": 1,
+          "sugerencias": [
+            "bolso",
+            "audífonos",
+            "lentes"
+          ],
+          "similitud_correcto": 0.618,
+          "mejor_similitud_ajena": 0.387
+        },
+        {
+          "consulta": "Perdí unas gafas de sol",
+          "correcto": "lentes",
+          "puesto": 1,
+          "sugerencias": [
+            "lentes"
+          ],
+          "similitud_correcto": 0.341,
+          "mejor_similitud_ajena": 0.274
+        },
+        {
+          "consulta": "Perdí un reloj de cuero",
+          "correcto": "reloj",
+          "puesto": 1,
+          "sugerencias": [
+            "reloj"
+          ],
+          "similitud_correcto": 0.34,
+          "mejor_similitud_ajena": 0.285
+        }
+      ],
+      "resumen": {
+        "primera": 5,
+        "tres_primeras": 5,
+        "no_aparece": 0,
+        "de": 5,
+        "sugerencias_con_pareja": 11,
+        "sin_pareja_vacias": 0,
+        "sin_pareja": 0,
+        "sugerencias_sin_pareja": 0
+      }
+    }
+  ]
+}
